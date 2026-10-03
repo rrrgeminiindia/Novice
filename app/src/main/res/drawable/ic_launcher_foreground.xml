@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center circular glow -->
+    <path
+        android:fillColor="#3038BDF8"
+        android:pathData="M54,34 A20,20 0 1,0 54,74 A20,20 0 1,0 54,34 Z" />
+
+    <!-- Waveform audio lines left side -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M31,48 L35,48 L35,60 L31,60 Z" />
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M37,42 L41,42 L41,66 L37,66 Z" />
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M43,36 L47,36 L47,72 L43,72 Z" />
+
+    <!-- Center Morphing / Cloned Mic Element -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M49,38 C49,35.2 51.2,33 54,33 C56.8,33 59,35.2 59,38 L59,52 C59,54.8 56.8,57 54,57 C51.2,57 49,54.8 49,52 Z" />
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M46,49 C46,54.5 50.5,59 56,59 L56,64 L52,64 L52,67 L60,67 L60,64 L56,64 C61.5,64 66,59.5 66,54 L63,54 C63,58.4 59.4,62 55,62 C50.6,62 47,58.4 47,54 Z" />
+
+    <!-- Waveform audio lines right side -->
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M65,36 L69,36 L69,72 L65,72 Z" />
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M71,42 L75,42 L75,66 L71,66 Z" />
+    <path
+        android:fillColor="#FDA4AF"
+        android:pathData="M77,48 L81,48 L81,60 L77,60 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "VoiceClone Live",
+  "description": "Real-time voice cloning and live speech transformation engine with acoustic DSP and voice personas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
